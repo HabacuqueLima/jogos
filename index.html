@@ -124,9 +124,10 @@ footer small{font-size:14px;color:var(--dim)}
 
 <script>
 {
-/* Para arquivar um jogo novo: acrescente uma linha em G.
+/* Para arquivar um jogo novo: acrescente uma linha NO INÍCIO de G (o mais novo vem sempre primeiro).
    n nome · u link · d descrição · e descrição em inglês · k cor do cartucho · c cor na tela · f imagem do cartucho em img/ */
 const G=[
+{n:'Anti-Herói',u:'https://anti-heroi.pages.dev',k:'#7a4fd0',c:'#fac51e',d:'Monte um personagem com cabeça, tronco e pernas, esfregue o giz no papel e pinte.',e:'Mix a head, torso and legs, rub the crayon over the paper and color your character.',f:'anti-heroi'},
 {n:'Alpinista',u:'https://alpinista.pages.dev',k:'#e0672a',c:'#ff9a57',d:'Suba o paredão de apoio em apoio, da base verde até o cume nas nuvens.',e:'Climb the rock face hold by hold, from the green base to a summit in the clouds.',f:'alpinista'},
 {n:'Drift Racing City',u:'https://drift-racing-city.pages.dev',k:'#e6266f',c:'#ff6fa6',d:'Rally noturno pela cidade. Freie na curva e entre de lado.',e:'A night rally through the city. Brake into the corner and slide through it.',f:'drift'},
 {n:'Snowball',u:'https://the-snowball-game.pages.dev',k:'#2e4a86',c:'#bfe0ff',d:'Guerra de bolas de neve em que cada acerto traz mais gente para a briga.',e:'A snowball fight where every hit brings more people into the brawl.',f:'snowball'},
@@ -136,8 +137,7 @@ const G=[
 {n:'Pacururu',u:'https://habacuquelima.github.io/pacururu/',k:'#2f6b46',c:'#8fe08a',d:'Nade pelo rio, coma os sapos e cuspa-os nas sacolas de lixo.',e:'Swim down the river, eat the frogs and spit them at the trash bags.',f:'pacururu'},
 {n:'Neon Break',u:'https://habacuquelima.github.io/neon-break/',k:'#1f2a36',c:'#62ead9',d:'Rebata a bola, destrua os blocos e não deixe nada cair.',e:'Bounce the ball, smash the blocks and let nothing drop.',f:'neon-break'},
 {n:'Gato & Pinguins',u:'https://habacuquelima.github.io/gato-pinguim/',k:'#28586b',c:'#f58b4f',d:'Alcance os pinguins no labirinto e cuidado com os ovos pelo caminho.',e:'Catch the penguins in the maze and watch out for the eggs along the way.',f:'gato-pinguins'},
-{n:'Luquadrados',u:'https://habacuquelima.github.io/Luquadrados/',k:'#d9cfb4',c:'#ff6a4d',d:'Quebre os blocos que não são de ferro e faça combos para ampliar a base.',e:'Break the blocks that are not iron and chain combos to widen your paddle.',f:'luquadrados'},
-{n:'Anti-Herói',u:'https://anti-heroi.pages.dev',k:'#7a4fd0',c:'#fac51e',d:'Monte um personagem com cabeça, tronco e pernas, esfregue o giz no papel e pinte.',e:'Mix a head, torso and legs, rub the crayon over the paper and color your character.',f:'anti-heroi'}
+{n:'Luquadrados',u:'https://habacuquelima.github.io/Luquadrados/',k:'#d9cfb4',c:'#ff6a4d',d:'Quebre os blocos que não são de ferro e faça combos para ampliar a base.',e:'Break the blocks that are not iron and chain combos to widen your paddle.',f:'luquadrados'}
 ];
 const T={
 pt:{count:n=>n+' cartuchos',play:'Jogar',open:'Abrir jogo',eject:'ejetar',power:'ligar',sound:'som',none:'sem jogo',put:'encaixe um',cart:'cartucho',way:'a caminho',load:'lendo...',ok:'pronto',
