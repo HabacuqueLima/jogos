@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Onda Games</title>
-<meta name="claude:search" content="Onda Games: arquivo de dez jogos de navegador apresentados como cartuchos físicos em uma prateleira. A pessoa escolhe um cartucho, ele voa até um console retrô escuro, encaixa no slot, liga a tela e abre o jogo. Visual fotorrealista em grafite, com etiquetas gastas, LED e tela verdes, inspirado em consoles de 16 bits. Também: launcher de jogos, game shelf, estante de cartuchos. Em português e inglês.">
+<meta name="claude:search" content="Onda Games: arquivo de onze jogos de navegador apresentados como cartuchos físicos em uma prateleira. A pessoa escolhe um cartucho, ele voa até um console retrô escuro, encaixa no slot, liga a tela e abre o jogo. Visual fotorrealista em grafite, com etiquetas gastas, LED e tela verdes, inspirado em consoles de 16 bits. Também: launcher de jogos, game shelf, estante de cartuchos. Em português e inglês.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#0b0b0c">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2048%2048%22%3E%3Crect%20width%3D%2248%22%20height%3D%2248%22%20rx%3D%2210%22%20fill%3D%22%23161617%22/%3E%3Cdefs%3E%3CclipPath%20id%3D%22lc%22%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2224%22%20r%3D%2220%22/%3E%3C/clipPath%3E%3C/defs%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2224%22%20r%3D%2222%22%20fill%3D%22none%22/%3E%3Cg%20clip-path%3D%22url%28%23lc%29%22%3E%3Cpath%20d%3D%22M0%200H48V17.500q-5.500%206%20-11%200t-11%200t-11%200t-11%200t-11%200Z%22%20fill%3D%22%23ff5a1f%22/%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23ff5a1f%22%3E%3Cpath%20d%3D%22M-12%2026q5.5%20-7%2011%200t11%200t11%200t11%200t11%200t11%200%22%20stroke-width%3D%225.500%22/%3E%3Cpath%20d%3D%22M-12%2034q5.5%20-7%2011%200t11%200t11%200t11%200t11%200t11%200%22%20stroke-width%3D%224%22/%3E%3Cpath%20d%3D%22M-12%2041q5.5%20-7%2011%200t11%200t11%200t11%200t11%200t11%200%22%20stroke-width%3D%222.600%22/%3E%3C/g%3E%3C/g%3E%3C/svg%3E">
@@ -90,7 +90,7 @@ h2{font-size:clamp(26px,2.6vw,42px);line-height:1.05;margin:0;font-weight:500;le
 #go{display:grid;place-items:center;background:linear-gradient(#ff8248,#f4551c 45%,#dd420c);color:#160600;font-weight:700;text-decoration:none;height:46px;padding:0 20px;border-radius:9px;box-shadow:0 4px 0 #8c2a05,0 8px 10px #000a,inset 0 1px 1px #ffc3a4;transition:transform .1s,box-shadow .1s;touch-action:manipulation}
 #go:active{transform:translateY(3px);box-shadow:0 1px 0 #a53307}
 #info,#pads{position:relative;z-index:3}
-#pads{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px 6px;padding:10px 14px 4px}
+#pads{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px 6px;padding:10px 14px 4px}
 #pads button{height:46px;padding:0;border-radius:7px;background:linear-gradient(#47474b,#303033 45%,#28282b);box-shadow:0 1px 0 #1b1b1d,0 4px 0 #121213,0 7px 8px #000a,inset 0 1px 1px #8a8a90,inset 0 -2px 3px #0006;font-size:16px;font-weight:500;color:#cfcec9;display:grid;place-content:center;justify-items:center;gap:3px}
 #pads i{width:14px;height:4px;border-radius:2px;background:var(--k)}
 #pads button:active{transform:translateY(2px);box-shadow:0 1px 0 #0c0c0d}
@@ -100,7 +100,7 @@ h2{font-size:clamp(26px,2.6vw,42px);line-height:1.05;margin:0;font-weight:500;le
  #info{order:1;grid-template-columns:minmax(0,1fr);padding:0 0 22px 28px;row-gap:14px;justify-items:start}
  #info p{grid-row:auto;margin:0;max-width:17em}
  #con{order:2}
- #pads{order:3;grid-template-columns:repeat(5,minmax(0,48px));align-content:end;justify-content:end;gap:10px 7px;padding:0 28px 26px 0}
+ #pads{order:3;grid-template-columns:repeat(4,minmax(0,48px));align-content:end;justify-content:end;gap:10px 7px;padding:0 28px 26px 0}
  #pads button{height:48px}
  #go{order:2}
 }
@@ -136,7 +136,8 @@ const G=[
 {n:'Pacururu',u:'https://habacuquelima.github.io/pacururu/',k:'#2f6b46',c:'#8fe08a',d:'Nade pelo rio, coma os sapos e cuspa-os nas sacolas de lixo.',e:'Swim down the river, eat the frogs and spit them at the trash bags.',f:'pacururu'},
 {n:'Neon Break',u:'https://habacuquelima.github.io/neon-break/',k:'#1f2a36',c:'#62ead9',d:'Rebata a bola, destrua os blocos e não deixe nada cair.',e:'Bounce the ball, smash the blocks and let nothing drop.',f:'neon-break'},
 {n:'Gato & Pinguins',u:'https://habacuquelima.github.io/gato-pinguim/',k:'#28586b',c:'#f58b4f',d:'Alcance os pinguins no labirinto e cuidado com os ovos pelo caminho.',e:'Catch the penguins in the maze and watch out for the eggs along the way.',f:'gato-pinguins'},
-{n:'Luquadrados',u:'https://habacuquelima.github.io/Luquadrados/',k:'#d9cfb4',c:'#ff6a4d',d:'Quebre os blocos que não são de ferro e faça combos para ampliar a base.',e:'Break the blocks that are not iron and chain combos to widen your paddle.',f:'luquadrados'}
+{n:'Luquadrados',u:'https://habacuquelima.github.io/Luquadrados/',k:'#d9cfb4',c:'#ff6a4d',d:'Quebre os blocos que não são de ferro e faça combos para ampliar a base.',e:'Break the blocks that are not iron and chain combos to widen your paddle.',f:'luquadrados'},
+{n:'Anti-Herói',u:'https://anti-heroi.pages.dev',k:'#7a4fd0',c:'#fac51e',d:'Monte um personagem com cabeça, tronco e pernas, esfregue o giz no papel e pinte.',e:'Mix a head, torso and legs, rub the crayon over the paper and color your character.',f:'anti-heroi'}
 ];
 const T={
 pt:{count:n=>n+' cartuchos',play:'Jogar',open:'Abrir jogo',eject:'ejetar',power:'ligar',sound:'som',none:'sem jogo',put:'encaixe um',cart:'cartucho',way:'a caminho',load:'lendo...',ok:'pronto',
